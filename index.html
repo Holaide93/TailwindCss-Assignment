@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style>
+        @import "tailwind.css";
+        body {
+            background-image: url('./images/bg-intro-desktop.png');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        @screen sm {
+            body {
+                background-image: url('./images/bg-intro-mobile.png');
+            }
+        }
+    </style>
+  </head>
+  <body class="bg-red-400" >
+    <main class="w-full h-screen max-w-7xl mx-auto flex items-center justify-center sm:justify-center ">
+        <div class=" justify-center items-center space-x-8 md:flex md:flex-row sm:flex sm:flex-col sm:justify-center sm:p-4 sm:mx-auto sm:max-w-md">
+            <div class="w-1/2 md:w-1/2 sm:w-full sm:p-4 xs:w-full">
+                <h1 class="text-5xl mb-4 text-white lg:text-6xl lg:text-left font-bold md:text-4xl sm:text-4xl sm:text-center md:text-left sm:text-center">Learn coding by watching others</h1>
+                <p class="text-white sm:text-center lg:text-left md:text-left">See how experienced developers solve problems in real-time watching scripted tutorial is great, but understanding how developer think is valuable</p>
+            </div>
+   
+            <div class=" sm:w-full sm:p-4 xs:w-full lg:w-3/4">
+                <div class="bg-purple-600 w-3/4 mb-4 p-4 rounded-lg shadow-lg sm:w-full lg:w-3/4 ">
+                    <p class="text-white text-center"><b>Try it free 7 days</b> then $20/month. thereafter</p>
+                </div>
+                <div class="bg-white p-8 max-w-7xl lg:w-3/4 w-3/4 rounded-lg shadow-lg sm:w-full xs:w-full">
+                    <form action="">
+                        
+                        <input type="text" placeholder="Johnathan" class="w-full mb-4 p-4 rounded-lg border border-1 sm:w-full">
+                        <input type="text" placeholder="Last Name" class="w-full mb-4 p-4 rounded-lg border border-1 sm:w-full">
+                        <input type="email" placeholder="Email" class="w-full mb-4 p-4 rounded-lg border border-1 sm:w-full">
+                        <input type="password" placeholder="Password" class="w-full mb-4 p-4 rounded-lg  border border-1 sm:w-full">                    
+                        <div class="w-full bg-green-600 p-4 rounded-lg text-center cursor-pointer hover:bg-green-700 transition duration-300 sm:w-full">
+                            <button class="text-center text-white font-bold">Claim Your Free Trial</button>
+                        </div>
+                    </form>
+                </div>
+                
+            </div>
+        </div>
+    </main>
+  </body>
+</html>
